@@ -67,6 +67,9 @@ h2.section { font-size: 14px; letter-spacing: 0.22em; text-transform: uppercase;
 .game p { color: #cdd3df; }
 .wela { --accent: var(--warm); }
 .journey { --accent: var(--cool); }
+.outlaw { --accent: #e07b4a; }
+.badge { display: inline-block; padding: 8px 16px; border-radius: 999px; font-weight: 600; font-size: 14px;
+  border: 1px solid var(--accent); color: var(--accent); }
 .game h3 { color: var(--accent); }
 
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 18px; }
