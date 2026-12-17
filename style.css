@@ -86,3 +86,4 @@ html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"], html[lang="p
   .frame { padding: 22px 16px; }
   header.top .brand span { display: none; }
 }
+[hidden] { display: none !important; }

@@ -2,7 +2,7 @@
 
 // ---- Set these two before publishing the site. ----
 const CONTACT_EMAIL = "ulualiquioluali@gmail.com";   // the public address players can write to
-const PLAY_STORE_URL = "";               // the Google Play link, once the game is published
+const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.ulualiquioluali.thejourney";
 
 (function () {
   // Language: saved choice, else the browser's language, else English.

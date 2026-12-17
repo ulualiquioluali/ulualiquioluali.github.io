@@ -1,0 +1,99 @@
+/* Ulualiqui Oluali: developer home page. Warm (Wela) meets cool (The Journey). */
+:root {
+  --bg: #0b0d14;
+  --card: #141823;
+  --line: rgba(255, 255, 255, 0.09);
+  --text: #f1f3f8;
+  --muted: #9aa3b5;
+  --warm: #e9a25f;
+  --cool: #61e6ff;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 Outfit, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+a { color: var(--text); }
+img { display: block; max-width: 100%; }
+
+header.top {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 2;
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 1040px; margin: 0 auto; padding: 18px 20px;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; }
+.brand img { width: 34px; height: 34px; border-radius: 50%; }
+nav.lang { display: flex; gap: 4px; }
+nav.lang button {
+  font: 600 12px Outfit, sans-serif; letter-spacing: 0.1em; cursor: pointer;
+  background: rgba(0, 0, 0, 0.35); color: var(--muted);
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px 11px;
+}
+nav.lang button[aria-pressed="true"] { color: var(--text); border-color: rgba(255, 255, 255, 0.5); }
+
+.hero {
+  position: relative; text-align: center; padding: 130px 20px 70px;
+  background:
+    linear-gradient(180deg, rgba(11, 13, 20, 0.35) 0%, rgba(11, 13, 20, 0.7) 60%, var(--bg) 100%),
+    url("games/hero.jpg") center / cover no-repeat;
+}
+.avatar {
+  width: 132px; height: 132px; border-radius: 50%; margin: 0 auto;
+  border: 3px solid rgba(255, 255, 255, 0.85); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+.hero h1 { font-size: clamp(36px, 7vw, 60px); font-weight: 800; margin: 20px 0 4px; letter-spacing: -0.01em; }
+.hero .tag {
+  margin: 0; font-weight: 600; font-size: 18px;
+  background: linear-gradient(90deg, var(--warm), var(--cool));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero .lead { max-width: 560px; margin: 16px auto 0; color: #d4d9e4; }
+
+main { max-width: 1040px; margin: 0 auto; padding: 10px 20px 60px; }
+h2.section { font-size: 14px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin: 30px 0 16px; }
+
+.game {
+  display: grid; grid-template-columns: 1.15fr 1fr; overflow: hidden;
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px; margin-bottom: 22px;
+}
+.game .banner { width: 100%; height: 100%; object-fit: cover; min-height: 260px; }
+.game .body { padding: 26px 28px; }
+.game .title { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.game .title img { width: 64px; height: 64px; border-radius: 16px; }
+.game h3 { margin: 0; font-size: 26px; font-weight: 800; }
+.game .genre { margin: 0; font-size: 14px; color: var(--muted); }
+.game p { color: #cdd3df; }
+.wela { --accent: var(--warm); }
+.journey { --accent: var(--cool); }
+.game h3 { color: var(--accent); }
+
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 18px; }
+.btn {
+  display: inline-block; padding: 11px 20px; border-radius: 999px; font-weight: 600; text-decoration: none;
+  background: var(--accent); color: #0b0d14;
+}
+.btn:hover { filter: brightness(1.1); color: #0b0d14; }
+.link { color: var(--muted); font-size: 15px; }
+.link:hover { color: var(--text); }
+
+.contact { text-align: center; padding: 10px 0; }
+.contact p { color: #cdd3df; margin: 0 0 8px; }
+.mail { font-size: 20px; font-weight: 600; color: var(--warm); }
+
+footer {
+  max-width: 1040px; margin: 0 auto; padding: 22px 20px 40px; color: var(--muted); font-size: 14px;
+  border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 18px;
+}
+footer a { color: var(--muted); }
+
+[data-lang] { display: none; }
+html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"], html[lang="pt"] [data-lang="pt"] { display: revert; }
+
+@media (max-width: 760px) {
+  .game { grid-template-columns: 1fr; }
+  .game .banner { min-height: 0; aspect-ratio: 1024 / 500; }
+  .game .body { padding: 22px 20px; }
+  .hero { padding-top: 100px; }
+}
