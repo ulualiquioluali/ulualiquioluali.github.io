@@ -8,7 +8,7 @@ const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.uluali
   // Language: saved choice, else the browser's language, else English.
   const saved = (() => { try { return localStorage.getItem("lang"); } catch (e) { return null; } })();
   const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
-  let lang = saved || (["fr", "pt"].includes(nav) ? nav : "en");
+  let lang = "en"; // English only
   const setLang = (l) => {
     lang = l;
     document.documentElement.lang = l;
