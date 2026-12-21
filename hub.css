@@ -101,3 +101,8 @@ html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"], html[lang="p
   .game .body { padding: 22px 20px; }
   .hero { padding-top: 100px; }
 }
+
+/* official store badges (Google Play badge has built-in padding) */
+.store-badge { display: inline-block; line-height: 0; }
+.store-badge img { height: 66px; width: auto; margin: -10px -10px -10px -11px; }
+.store-badge:hover { filter: brightness(1.15); }

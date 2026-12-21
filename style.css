@@ -87,3 +87,8 @@ html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"], html[lang="p
   header.top .brand span { display: none; }
 }
 [hidden] { display: none !important; }
+
+/* official Google Play badge */
+.store-badge { display: inline-block; margin-top: 22px; line-height: 0; }
+.store-badge img { height: 78px; width: auto; }
+.store-badge:hover { filter: brightness(1.15); }
