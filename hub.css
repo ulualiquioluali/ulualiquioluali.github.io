@@ -131,3 +131,7 @@ html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"], html[lang="p
 .game .trailer.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); justify-content: center; gap: 14px; }
 .game .trailer.trio > * { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; background: #000; height: auto; max-height: none; }
 @media (max-width: 760px) { .game .trailer.trio { gap: 8px; padding: 12px; } }
+
+/* SkyThread: show the whole flyer, feet included */
+.game.sky .banner { object-position: center bottom; }
+@media (max-width: 760px) { .game.sky .banner { aspect-ratio: 1200 / 719; } }
