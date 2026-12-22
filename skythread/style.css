@@ -13,7 +13,7 @@ html, body { margin: 0; }
 body {
   color: var(--text);
   /* blurred copy fills the sides on very wide windows */
-  background: #08182c url("bg-blur.jpg?v=2") center / cover fixed;
+  background: #08182c url("bg-blur.jpg?v=3") center / cover fixed;
   font: 17px/1.65 Outfit, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
 }
 /* full-window background, fixed while the page scrolls (works on phones too) */
@@ -21,7 +21,7 @@ body::before {
   content: ""; position: fixed; inset: 0; z-index: -2;
   /* covers the window, but never so large that the ring or the flyer's feet get cut:
      at most 175vh wide, so the whole ring-to-feet part always fits the height */
-  background: url("bg.jpg?v=2") center 78% / min(max(100vw, 125.2vh), 175vh) auto no-repeat;
+  background: url("bg.jpg?v=3") center 78% / min(max(100vw, 125.2vh), 175vh) auto no-repeat;
   -webkit-mask-image: linear-gradient(90deg, transparent calc(50% - 87.5vh), #000 calc(50% - 80vh), #000 calc(50% + 80vh), transparent calc(50% + 87.5vh));
   mask-image: linear-gradient(90deg, transparent calc(50% - 87.5vh), #000 calc(50% - 80vh), #000 calc(50% + 80vh), transparent calc(50% + 87.5vh));
 }
