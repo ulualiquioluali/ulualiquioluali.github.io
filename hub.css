@@ -126,3 +126,8 @@ html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"], html[lang="p
 .game .trailer video { display: block; border-radius: 12px; background: #000; }
 .game .trailer.wide video { width: 100%; max-width: 760px; aspect-ratio: 16 / 9; }
 .game .trailer.tall video { height: 480px; max-height: 70vh; aspect-ratio: 9 / 16; object-fit: cover; }
+
+/* The Journey: screenshot | trailer | screenshot */
+.game .trailer.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); justify-content: center; gap: 14px; }
+.game .trailer.trio > * { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; background: #000; height: auto; max-height: none; }
+@media (max-width: 760px) { .game .trailer.trio { gap: 8px; padding: 12px; } }
