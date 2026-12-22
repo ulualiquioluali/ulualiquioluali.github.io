@@ -12,13 +12,27 @@
 html, body { margin: 0; }
 body {
   color: var(--text);
-  background: #08182c;
+  /* blurred copy fills the sides on very wide windows */
+  background: #08182c url("bg-blur.jpg") center / cover fixed;
   font: 17px/1.65 Outfit, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
 }
 /* full-window background, fixed while the page scrolls (works on phones too) */
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -2;
-  background: url("bg.jpg") center bottom / cover no-repeat;
+  /* covers the window, but never so large that the ring or the flyer's feet get cut:
+     at most 175vh wide, so the whole ring-to-feet part always fits the height */
+  background: url("bg.jpg") center 78% / min(max(100vw, 125.2vh), 175vh) auto no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent calc(50% - 87.5vh), #000 calc(50% - 80vh), #000 calc(50% + 80vh), transparent calc(50% + 87.5vh));
+  mask-image: linear-gradient(90deg, transparent calc(50% - 87.5vh), #000 calc(50% - 80vh), #000 calc(50% + 80vh), transparent calc(50% + 87.5vh));
+}
+/* tall screens (phones): fit the whole ring across the width, flyer at the bottom */
+@media (max-aspect-ratio: 1/1) {
+  body::before {
+    background-position: 56% 100%;
+    background-size: 200vw auto;
+    -webkit-mask-image: linear-gradient(180deg, transparent calc(100% - 160vw), #000 calc(100% - 140vw));
+    mask-image: linear-gradient(180deg, transparent calc(100% - 160vw), #000 calc(100% - 140vw));
+  }
 }
 body::after {
   content: ""; position: fixed; inset: 0; z-index: -1;
