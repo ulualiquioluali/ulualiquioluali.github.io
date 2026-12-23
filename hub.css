@@ -114,6 +114,8 @@ html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"], html[lang="p
 .apple-soon small { position: absolute; left: 0; right: 0; bottom: -17px; text-align: center; font-size: 11px; line-height: 1;
   color: var(--muted); letter-spacing: 0.04em; }
 
+.store-badge.apple img { height: 44px; margin: 0; }
+
 /* social links */
 .social { display: flex; justify-content: center; gap: 14px; margin-top: 18px; }
 .social a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1px solid var(--line);
